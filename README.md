@@ -1,5 +1,5 @@
 # Betting on Rotten Tomatoes Scores
-ORCA E2500 final project · [Your name] and Amira
+ORCA E2500 final project · Amira and Clara
 
 - `rt_model.ipynb`: all code (backtest, bet calculations, results). Run top to bottom.
 - `data/past_movies.csv`: 20 past movies, with a source link for every number
