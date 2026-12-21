@@ -1,0 +1,21 @@
+title,year,thursday_previews_m,opening_weekend_m,opening_day_m,rt_score,source_opening,source_previews,check_by_hand
+Avengers: Endgame,2019,60.0,357.1,157.5,94,https://www.boxofficemojo.com/title/tt4154796/,https://www.boxofficemojo.com/news/?id=4506,no (both in BOM report); opening_day
+Avengers: Infinity War,2018,39.0,257.7,106.3,85,https://www.boxofficemojo.com/title/tt4154756/,https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Box_office,previews; opening_day
+Star Wars: The Force Awakens,2015,57.0,248.0,119.1,93,https://www.boxofficemojo.com/title/tt2488496/,https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens#Box_office,previews; opening_day
+Star Wars: The Last Jedi,2017,45.0,220.0,104.7,91,https://www.boxofficemojo.com/title/tt2527336/,https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi#Box_office,previews; opening_day
+Spider-Man: No Way Home,2021,50.0,260.1,121.9,93,https://www.boxofficemojo.com/title/tt10872600/,https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home#Box_office,previews; opening_day
+Star Wars: The Rise of Skywalker,2019,40.0,177.4,89.6,51,https://www.boxofficemojo.com/title/tt2527338/,https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Box_office,previews and rt_score; opening_day
+Avengers: Age of Ultron,2015,27.6,191.3,84.5,76,https://www.boxofficemojo.com/title/tt2395427/,https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Box_office,previews; opening_day
+Black Panther,2018,25.2,202.0,75.9,96,https://www.boxofficemojo.com/title/tt1825683/,https://en.wikipedia.org/wiki/Black_Panther_(film)#Box_office,previews; opening_day
+Captain America: Civil War,2016,25.0,179.1,75.5,90,https://www.boxofficemojo.com/title/tt3498820/,https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Box_office,previews; opening_day
+Doctor Strange in the Multiverse of Madness,2022,36.0,187.4,90.7,73,https://www.boxofficemojo.com/title/tt9419884/,https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness#Box_office,previews; opening_day
+Black Panther: Wakanda Forever,2022,28.0,181.3,84.0,83,https://www.boxofficemojo.com/title/tt9114286/,https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever#Box_office,previews; opening_day
+Thor: Love and Thunder,2022,29.0,144.2,69.0,63,https://www.boxofficemojo.com/title/tt10648342/,https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder#Box_office,previews; opening_day
+Ant-Man and the Wasp: Quantumania,2023,17.5,106.1,46.0,46,https://www.boxofficemojo.com/title/tt10954600/,https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania#Box_office,previews; opening_day
+Batman v Superman: Dawn of Justice,2016,27.7,166.0,81.6,29,https://www.boxofficemojo.com/title/tt2975590/,https://en.wikipedia.org/wiki/Batman_v_Superman:_Dawn_of_Justice#Box_office,previews; opening_day
+Deadpool & Wolverine,2024,38.5,211.4,96.0,78,https://www.boxofficemojo.com/title/tt6263850/,https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine#Box_office,previews; opening_day
+The Batman,2022,21.6,134.0,57.0,85,https://www.boxofficemojo.com/title/tt1877830/,https://en.wikipedia.org/wiki/The_Batman_(film)#Box_office,previews; opening_day
+Captain America: Brave New World,2025,12.0,88.8,36.7,48,https://www.boxofficemojo.com/title/tt14513804/,https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World#Box_office,previews and rt_score; opening_day
+Captain Marvel,2019,20.7,153.4,61.4,79,https://www.boxofficemojo.com/title/tt4154664/,https://en.wikipedia.org/wiki/Captain_Marvel_(film)#Box_office,previews; opening_day
+Superman,2025,22.5,125.0,56.0,83,https://www.boxofficemojo.com/title/tt5950044/,https://en.wikipedia.org/wiki/Superman_(2025_film)#Box_office,previews and opening (check final actual); opening_day
+Spider-Man: Brand New Day,2026,72.0,360.1,168.0,90,https://abcnews.com/culture/story/spider-man-brand-new-day-biggest-opening-weekend-135310254,https://www.complex.com/pop-culture/a/treyalston/spider-man-brand-new-day-box-office-opening-weekend,opening day from CTV/AP says $168M; rt_score (90% at opening)
