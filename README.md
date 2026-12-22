@@ -44,6 +44,6 @@ Part 5 reproduces the results above from `bets.csv`. The simulations are random,
 | `bets.csv` | Our five bets, prices, stakes, probabilities and outcomes |
 | `source_check.csv` | The 12 weakest-sourced entries, each checked by hand against its link |
 | `BOX_OFFICE_NOTES.md` | Notes behind the box office bet |
-| `figures/` | Charts saved by the notebook: report Figures 1 and 2 and the Doomsday decision chart |
+| `fig1_backtest.png`, `fig2_doomsday.png`, `doomsday_decision.png` | Report Figures 1 and 2 and the Doomsday decision chart (re-running the notebook saves copies to a `figures/` folder) |
 
 Full method and validation are in our report.
