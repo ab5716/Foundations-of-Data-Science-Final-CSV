@@ -27,4 +27,23 @@ prices, and bet where our probability differed from the market.
 | 5 | Avengers: Doomsday audience score | Polymarket | NO on 95+ | 99¢ | $10 | 99.0% | $0.00 | 83% | Won | +$0.10 | 0.000 |
 | | Total | | | | $205 | | +$27.44 | | 5 of 5 | +$89.18 | 0.028 (avg) |
 
-A winning
+A winning bet pays the stake divided by the entry price. Expected P&L = stake × probability / price − stake.
+Brier per bet = (our probability − outcome)^2, where outcome = 1 if our side won; the score is the average over the five bets.
+
+## How to run
+Download the repo and open `rt_model.ipynb` in Jupyter or Google Colab, with all files in the
+same folder. Run all cells top to bottom (Python 3, numpy, pandas, scipy, matplotlib).
+Random seeds are fixed, so the numbers match our report. Part 5 reproduces the results above from `bets.csv`.
+
+## Files
+| File | What it is |
+|---|---|
+| `rt_model.ipynb` | All code: critic model and backtest (Parts 1–5), box office (Part 6), audience score (Part 7) |
+| `past_movies.csv` | 20 past films' review-day and final Tomatometer scores, with sources |
+| `past_openings.csv` | 20 past openings: Thursday previews, opening day, weekend, with sources |
+| `bets.csv` | Our five bets, prices, stakes, probabilities and outcomes |
+| `source_check.csv` | The 12 weakest-sourced entries, each checked by hand against its link |
+| `BOX_OFFICE_NOTES.md` | Notes behind the box office bet |
+| `doomsday_decision.png` | Chart saved by the notebook |
+
+Full method and validation are in our report.
