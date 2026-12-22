@@ -33,17 +33,17 @@ Brier per bet = (our probability − outcome)^2, where outcome = 1 if our side w
 ## How to run
 Download the repo and open `rt_model.ipynb` in Jupyter or Google Colab, with all files in the
 same folder. Run all cells top to bottom (Python 3, numpy, pandas, scipy, matplotlib).
-Random seeds are fixed, so the numbers match our report. Part 5 reproduces the results above from `bets.csv`.
+Part 5 reproduces the results above from `bets.csv`. The simulations are random, so re-running gives values within a few tenths of a point of those we emailed (e.g., Bet 1 gives 74.8% against the emailed 74.6%); the report uses the emailed values.
 
 ## Files
 | File | What it is |
 |---|---|
-| `rt_model.ipynb` | All code: critic model and backtest (Parts 1–5), box office (Part 6), audience score (Part 7) |
+| `rt_model.ipynb` | All code: critic model and backtest (Parts 1–3), staking rule (Part 4), results (Part 5), box office (Part 6), audience score (Part 7) |
 | `past_movies.csv` | 20 past films' review-day and final Tomatometer scores, with sources |
 | `past_openings.csv` | 20 past openings: Thursday previews, opening day, weekend, with sources |
 | `bets.csv` | Our five bets, prices, stakes, probabilities and outcomes |
 | `source_check.csv` | The 12 weakest-sourced entries, each checked by hand against its link |
 | `BOX_OFFICE_NOTES.md` | Notes behind the box office bet |
-| `doomsday_decision.png` | Chart saved by the notebook |
+| `figures/` | Charts saved by the notebook: report Figures 1 and 2 and the Doomsday decision chart |
 
 Full method and validation are in our report.
